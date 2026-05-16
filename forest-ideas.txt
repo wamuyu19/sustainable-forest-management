@@ -1,0 +1,4 @@
+Tehcnology Ideas for Forest Management
+1. Satellite imagery for deforestation detection
+2. Drones for monitoring tree health
+3. IoT sensors for fire detection
